@@ -16,6 +16,8 @@ import com.example.myfirstcomposeapp.components.b3.BrokenCounterTwo
 import com.example.myfirstcomposeapp.components.b3.MailAndPassword
 import com.example.myfirstcomposeapp.exercises.b3.Exercise32
 import com.example.myfirstcomposeapp.exercises.b4.Exercise47
+import com.example.myfirstcomposeapp.exercises.warmupb4.Controls07
+import com.example.myfirstcomposeapp.exercises.warmupb4.Controls08
 import com.example.myfirstcomposeapp.ui.theme.MyFirstComposeAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -25,7 +27,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MyFirstComposeAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Exercise47(modifier = Modifier.padding(innerPadding))
+                    Controls08(modifier = Modifier.padding(innerPadding))
                 }
             }
         }

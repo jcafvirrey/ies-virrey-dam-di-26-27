@@ -1,4 +1,4 @@
-package com.example.myfirstcomposeapp.exercises.b4
+package com.example.myfirstcomposeapp
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
